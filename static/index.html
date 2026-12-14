@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepSeek 路径优化智能物流平台</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">DS</span>
+    <div>
+      <h1>DeepSeek 路径优化智能物流平台</h1>
+      <p class="sub">LSTM 路况预测 · 车辆调度优化 · 低碳路径 · 端到端集成</p>
+    </div>
+  </div>
+  <div class="actions">
+    <label class="hour">预测时刻
+      <select id="hourSel">
+        <option value="8">08:00</option>
+        <option value="9" selected>09:00</option>
+        <option value="10">10:00</option>
+        <option value="12">12:00</option>
+        <option value="14">14:00</option>
+        <option value="17">17:00</option>
+        <option value="18">18:00</option>
+      </select>
+    </label>
+    <button id="runBtn" class="primary">生成调度方案</button>
+    <button id="insertBtn">插单</button>
+    <button id="exportBtn">导出路线</button>
+    <button id="importBtn">导入订单</button>
+    <button id="manageBtn">管理</button>
+  </div>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<main>
+  <section class="map-card">
+    <div class="card-head">
+      <h2>配送路网与车辆路线</h2>
+      <div id="legend" class="legend"></div>
+    </div>
+    <svg id="map" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet"></svg>
+    <p class="hint" id="mapHint">底图为武汉市洪山区真实路网：珞喻路、雄楚大道、民族大道、关山大道、南湖大道等；虚线为快速路（东湖隧道、三环线）。</p>
+  </section>
+
+  <section class="side-card">
+    <nav class="tabs">
+      <button class="tab active" data-tab="routes">车辆路线</button>
+      <button class="tab" data-tab="alts">方案对比</button>
+      <button class="tab" data-tab="forecast">路况预测</button>
+      <button class="tab" data-tab="track">轨迹回放</button>
+      <button class="tab" data-tab="ask">智能问答</button>
+    </nav>
+
+    <div class="tab-body" id="tab-routes"></div>
+    <div class="tab-body hidden" id="tab-alts"></div>
+    <div class="tab-body hidden" id="tab-forecast"></div>
+    <div class="tab-body hidden" id="tab-track"></div>
+
+    <div class="tab-body hidden" id="tab-ask">
+      <div class="explain" id="explain">点击「生成调度方案」后，这里会显示 DeepSeek 对方案的解释。</div>
+      <div class="ask-row">
+        <input id="askInput" placeholder="例如：为什么这样排线？碳排放多少？">
+        <button id="askBtn" class="primary">提问</button>
+      </div>
+      <div class="answer" id="answer"></div>
+      <p class="hint">未配置 DEEPSEEK_API_KEY 时自动使用本地规则回答。</p>
+    </div>
+  </section>
+</main>
+
+<!-- 导入订单 -->
+<div class="modal hidden" id="importModal">
+  <div class="modal-box">
+    <h3>批量导入订单（CSV）</h3>
+    <p class="hint">列名：order_no, address, node, window_start, window_end, weight, volume, temp_type</p>
+    <div class="file-row">
+      <input type="file" id="csvFile" accept=".csv,text/csv">
+      <span class="hint">选择 .csv 文件后会自动填入下方文本框，再点「导入」</span>
+    </div>
+    <textarea id="csvText" rows="8">order_no,address,node,window_start,window_end,weight,volume,temp_type
+ORD9001,示例地址 1 号,N12,09:00,12:00,35,0.4,0
+ORD9002,示例地址 2 号,N33,13:00,17:00,60,0.6,1</textarea>
+    <div class="modal-actions">
+      <button id="undoImport" class="left">撤销上次导入</button>
+      <button id="importCancel">取消</button>
+      <button id="importSubmit" class="primary">导入</button>
+    </div>
+    <pre id="importResult" class="result"></pre>
+  </div>
+</div>
+
+<!-- 动态插单 -->
+<div class="modal hidden" id="insertModal">
+  <div class="modal-box narrow">
+    <h3>动态插单</h3>
+    <p class="hint">插入一条新订单并立即重算方案，可与原方案对比。</p>
+    <div class="form-grid">
+      <label>订单号 <input id="insNo" value="ORD8001"></label>
+      <label>站点
+        <select id="insNode"><option value="N25">N25 武汉理工大学</option></select>
+      </label>
+      <label>时窗开始 <input id="insStart" value="13:00"></label>
+      <label>时窗结束 <input id="insEnd" value="17:00"></label>
+      <label>重量 kg <input id="insWeight" value="80"></label>
+      <label>体积 m³ <input id="insVolume" value="0.8"></label>
+      <label>温控
+        <select id="insTemp"><option value="0">常温</option><option value="1">冷藏</option><option value="2">冷冻</option></select>
+      </label>
+      <label>地址 <input id="insAddr" value="临时插单地址"></label>
+    </div>
+    <div class="modal-actions">
+      <button id="insertCancel">取消</button>
+      <button id="insertSubmit" class="primary">插单并重算</button>
+    </div>
+    <pre id="insertResult" class="result"></pre>
+  </div>
+</div>
+
+<!-- 系统管理 -->
+<div class="modal hidden" id="manageModal">
+  <div class="modal-box wide">
+    <h3>系统管理</h3>
+    <nav class="manage-tabs">
+      <button class="mtab active" data-mtab="orders">订单</button>
+      <button class="mtab" data-mtab="settings">参数配置</button>
+      <button class="mtab" data-mtab="logs">操作日志</button>
+      <button class="mtab" data-mtab="dict">数据字典</button>
+      <button class="mtab" data-mtab="drivers">司机绩效</button>
+      <button class="mtab" data-mtab="customers">客户档案</button>
+    </nav>
+    <div class="manage-body" id="manageBody"></div>
+    <div class="modal-actions">
+      <button id="exportOrders" class="left">导出订单 CSV</button>
+      <button id="resetBtn">重置演示数据</button>
+      <button id="manageClose" class="primary">关闭</button>
+    </div>
+  </div>
+</div>
+
+<footer>课程设计演示版 · 数据为模拟数据 · 单机运行</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

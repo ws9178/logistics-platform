@@ -1,0 +1,793 @@
+{
+ "nodes": [
+  {
+   "id": "N00",
+   "name": "光谷配送中心",
+   "lat": 30.507,
+   "lng": 114.399
+  },
+  {
+   "id": "N01",
+   "name": "光谷广场",
+   "lat": 30.506,
+   "lng": 114.397
+  },
+  {
+   "id": "N02",
+   "name": "珞雄路",
+   "lat": 30.505,
+   "lng": 114.407
+  },
+  {
+   "id": "N03",
+   "name": "关山口",
+   "lat": 30.506,
+   "lng": 114.418
+  },
+  {
+   "id": "N04",
+   "name": "华中科技大学",
+   "lat": 30.512,
+   "lng": 114.42
+  },
+  {
+   "id": "N05",
+   "name": "光谷大道",
+   "lat": 30.495,
+   "lng": 114.425
+  },
+  {
+   "id": "N06",
+   "name": "光谷软件园",
+   "lat": 30.479,
+   "lng": 114.416
+  },
+  {
+   "id": "N07",
+   "name": "金融港",
+   "lat": 30.488,
+   "lng": 114.43
+  },
+  {
+   "id": "N08",
+   "name": "关山大道",
+   "lat": 30.489,
+   "lng": 114.404
+  },
+  {
+   "id": "N09",
+   "name": "民族大道",
+   "lat": 30.5,
+   "lng": 114.391
+  },
+  {
+   "id": "N10",
+   "name": "虎泉",
+   "lat": 30.514,
+   "lng": 114.383
+  },
+  {
+   "id": "N11",
+   "name": "卓刀泉",
+   "lat": 30.517,
+   "lng": 114.373
+  },
+  {
+   "id": "N12",
+   "name": "广埠屯",
+   "lat": 30.523,
+   "lng": 114.362
+  },
+  {
+   "id": "N13",
+   "name": "街道口",
+   "lat": 30.526,
+   "lng": 114.352
+  },
+  {
+   "id": "N14",
+   "name": "武汉大学",
+   "lat": 30.535,
+   "lng": 114.36
+  },
+  {
+   "id": "N15",
+   "name": "水果湖",
+   "lat": 30.55,
+   "lng": 114.348
+  },
+  {
+   "id": "N16",
+   "name": "洪山广场",
+   "lat": 30.545,
+   "lng": 114.339
+  },
+  {
+   "id": "N17",
+   "name": "中南路",
+   "lat": 30.539,
+   "lng": 114.33
+  },
+  {
+   "id": "N18",
+   "name": "楚雄大道",
+   "lat": 30.506,
+   "lng": 114.36
+  },
+  {
+   "id": "N19",
+   "name": "书城路",
+   "lat": 30.506,
+   "lng": 114.351
+  },
+  {
+   "id": "N20",
+   "name": "南湖",
+   "lat": 30.488,
+   "lng": 114.339
+  },
+  {
+   "id": "N21",
+   "name": "野芷湖",
+   "lat": 30.477,
+   "lng": 114.348
+  },
+  {
+   "id": "N22",
+   "name": "马房山",
+   "lat": 30.515,
+   "lng": 114.356
+  },
+  {
+   "id": "N23",
+   "name": "东湖",
+   "lat": 30.552,
+   "lng": 114.376
+  },
+  {
+   "id": "N24",
+   "name": "珞喻东路",
+   "lat": 30.509,
+   "lng": 114.41
+  },
+  {
+   "id": "N25",
+   "name": "武汉理工大学",
+   "lat": 30.514,
+   "lng": 114.36
+  }
+ ],
+ "edges": [
+  {
+   "id": "EN13-N12",
+   "u": "N13",
+   "v": "N12",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.014,
+   "free_speed": 56
+  },
+  {
+   "id": "EN12-N13",
+   "u": "N12",
+   "v": "N13",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.014,
+   "free_speed": 56
+  },
+  {
+   "id": "EN12-N11",
+   "u": "N12",
+   "v": "N11",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.247,
+   "free_speed": 53
+  },
+  {
+   "id": "EN11-N12",
+   "u": "N11",
+   "v": "N12",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.247,
+   "free_speed": 53
+  },
+  {
+   "id": "EN11-N10",
+   "u": "N11",
+   "v": "N10",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.014,
+   "free_speed": 42
+  },
+  {
+   "id": "EN10-N11",
+   "u": "N10",
+   "v": "N11",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.014,
+   "free_speed": 42
+  },
+  {
+   "id": "EN10-N01",
+   "u": "N10",
+   "v": "N01",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.609,
+   "free_speed": 42
+  },
+  {
+   "id": "EN01-N10",
+   "u": "N01",
+   "v": "N10",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.609,
+   "free_speed": 42
+  },
+  {
+   "id": "EN01-N24",
+   "u": "N01",
+   "v": "N24",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.289,
+   "free_speed": 50
+  },
+  {
+   "id": "EN24-N01",
+   "u": "N24",
+   "v": "N01",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 1.289,
+   "free_speed": 50
+  },
+  {
+   "id": "EN24-N03",
+   "u": "N24",
+   "v": "N03",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 0.836,
+   "free_speed": 49
+  },
+  {
+   "id": "EN03-N24",
+   "u": "N03",
+   "v": "N24",
+   "road": "珞喻路",
+   "express": false,
+   "length_km": 0.836,
+   "free_speed": 49
+  },
+  {
+   "id": "EN19-N18",
+   "u": "N19",
+   "v": "N18",
+   "road": "雄楚大道",
+   "express": false,
+   "length_km": 0.862,
+   "free_speed": 58
+  },
+  {
+   "id": "EN18-N19",
+   "u": "N18",
+   "v": "N19",
+   "road": "雄楚大道",
+   "express": false,
+   "length_km": 0.862,
+   "free_speed": 58
+  },
+  {
+   "id": "EN18-N09",
+   "u": "N18",
+   "v": "N09",
+   "road": "雄楚大道",
+   "express": false,
+   "length_km": 3.044,
+   "free_speed": 57
+  },
+  {
+   "id": "EN09-N18",
+   "u": "N09",
+   "v": "N18",
+   "road": "雄楚大道",
+   "express": false,
+   "length_km": 3.044,
+   "free_speed": 57
+  },
+  {
+   "id": "EN09-N08",
+   "u": "N09",
+   "v": "N08",
+   "road": "雄楚大道",
+   "express": false,
+   "length_km": 1.746,
+   "free_speed": 55
+  },
+  {
+   "id": "EN08-N09",
+   "u": "N08",
+   "v": "N09",
+   "road": "雄楚大道",
+   "express": false,
+   "length_km": 1.746,
+   "free_speed": 55
+  },
+  {
+   "id": "EN01-N09",
+   "u": "N01",
+   "v": "N09",
+   "road": "民族大道",
+   "express": false,
+   "length_km": 0.881,
+   "free_speed": 47
+  },
+  {
+   "id": "EN09-N01",
+   "u": "N09",
+   "v": "N01",
+   "road": "民族大道",
+   "express": false,
+   "length_km": 0.881,
+   "free_speed": 47
+  },
+  {
+   "id": "EN09-N20",
+   "u": "N09",
+   "v": "N20",
+   "road": "民族大道",
+   "express": false,
+   "length_km": 5.158,
+   "free_speed": 44
+  },
+  {
+   "id": "EN20-N09",
+   "u": "N20",
+   "v": "N09",
+   "road": "民族大道",
+   "express": false,
+   "length_km": 5.158,
+   "free_speed": 44
+  },
+  {
+   "id": "EN03-N08",
+   "u": "N03",
+   "v": "N08",
+   "road": "关山大道",
+   "express": false,
+   "length_km": 2.318,
+   "free_speed": 50
+  },
+  {
+   "id": "EN08-N03",
+   "u": "N08",
+   "v": "N03",
+   "road": "关山大道",
+   "express": false,
+   "length_km": 2.318,
+   "free_speed": 50
+  },
+  {
+   "id": "EN08-N06",
+   "u": "N08",
+   "v": "N06",
+   "road": "关山大道",
+   "express": false,
+   "length_km": 1.6,
+   "free_speed": 55
+  },
+  {
+   "id": "EN06-N08",
+   "u": "N06",
+   "v": "N08",
+   "road": "关山大道",
+   "express": false,
+   "length_km": 1.6,
+   "free_speed": 55
+  },
+  {
+   "id": "EN20-N21",
+   "u": "N20",
+   "v": "N21",
+   "road": "南湖大道",
+   "express": false,
+   "length_km": 1.497,
+   "free_speed": 47
+  },
+  {
+   "id": "EN21-N20",
+   "u": "N21",
+   "v": "N20",
+   "road": "南湖大道",
+   "express": false,
+   "length_km": 1.497,
+   "free_speed": 47
+  },
+  {
+   "id": "EN21-N06",
+   "u": "N21",
+   "v": "N06",
+   "road": "南湖大道",
+   "express": false,
+   "length_km": 6.52,
+   "free_speed": 56
+  },
+  {
+   "id": "EN06-N21",
+   "u": "N06",
+   "v": "N21",
+   "road": "南湖大道",
+   "express": false,
+   "length_km": 6.52,
+   "free_speed": 56
+  },
+  {
+   "id": "EN13-N22",
+   "u": "N13",
+   "v": "N22",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 1.282,
+   "free_speed": 58
+  },
+  {
+   "id": "EN22-N13",
+   "u": "N22",
+   "v": "N13",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 1.282,
+   "free_speed": 58
+  },
+  {
+   "id": "EN22-N25",
+   "u": "N22",
+   "v": "N25",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 0.399,
+   "free_speed": 52
+  },
+  {
+   "id": "EN25-N22",
+   "u": "N25",
+   "v": "N22",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 0.399,
+   "free_speed": 52
+  },
+  {
+   "id": "EN25-N18",
+   "u": "N25",
+   "v": "N18",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 0.89,
+   "free_speed": 42
+  },
+  {
+   "id": "EN18-N25",
+   "u": "N18",
+   "v": "N25",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 0.89,
+   "free_speed": 42
+  },
+  {
+   "id": "EN22-N19",
+   "u": "N22",
+   "v": "N19",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 1.109,
+   "free_speed": 47
+  },
+  {
+   "id": "EN19-N22",
+   "u": "N19",
+   "v": "N22",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 1.109,
+   "free_speed": 47
+  },
+  {
+   "id": "EN19-N20",
+   "u": "N19",
+   "v": "N20",
+   "road": "南湖大道",
+   "express": false,
+   "length_km": 2.308,
+   "free_speed": 47
+  },
+  {
+   "id": "EN20-N19",
+   "u": "N20",
+   "v": "N19",
+   "road": "南湖大道",
+   "express": false,
+   "length_km": 2.308,
+   "free_speed": 47
+  },
+  {
+   "id": "EN13-N14",
+   "u": "N13",
+   "v": "N14",
+   "road": "八一路",
+   "express": false,
+   "length_km": 1.26,
+   "free_speed": 51
+  },
+  {
+   "id": "EN14-N13",
+   "u": "N14",
+   "v": "N13",
+   "road": "八一路",
+   "express": false,
+   "length_km": 1.26,
+   "free_speed": 51
+  },
+  {
+   "id": "EN14-N15",
+   "u": "N14",
+   "v": "N15",
+   "road": "东湖路",
+   "express": false,
+   "length_km": 2.025,
+   "free_speed": 55
+  },
+  {
+   "id": "EN15-N14",
+   "u": "N15",
+   "v": "N14",
+   "road": "东湖路",
+   "express": false,
+   "length_km": 2.025,
+   "free_speed": 55
+  },
+  {
+   "id": "EN15-N23",
+   "u": "N15",
+   "v": "N23",
+   "road": "东湖路",
+   "express": false,
+   "length_km": 2.69,
+   "free_speed": 54
+  },
+  {
+   "id": "EN23-N15",
+   "u": "N23",
+   "v": "N15",
+   "road": "东湖路",
+   "express": false,
+   "length_km": 2.69,
+   "free_speed": 54
+  },
+  {
+   "id": "EN15-N16",
+   "u": "N15",
+   "v": "N16",
+   "road": "中南路",
+   "express": false,
+   "length_km": 1.026,
+   "free_speed": 55
+  },
+  {
+   "id": "EN16-N15",
+   "u": "N16",
+   "v": "N15",
+   "road": "中南路",
+   "express": false,
+   "length_km": 1.026,
+   "free_speed": 55
+  },
+  {
+   "id": "EN16-N17",
+   "u": "N16",
+   "v": "N17",
+   "road": "中南路",
+   "express": false,
+   "length_km": 1.09,
+   "free_speed": 57
+  },
+  {
+   "id": "EN17-N16",
+   "u": "N17",
+   "v": "N16",
+   "road": "中南路",
+   "express": false,
+   "length_km": 1.09,
+   "free_speed": 57
+  },
+  {
+   "id": "EN01-N02",
+   "u": "N01",
+   "v": "N02",
+   "road": "光谷大道",
+   "express": false,
+   "length_km": 0.964,
+   "free_speed": 46
+  },
+  {
+   "id": "EN02-N01",
+   "u": "N02",
+   "v": "N01",
+   "road": "光谷大道",
+   "express": false,
+   "length_km": 0.964,
+   "free_speed": 46
+  },
+  {
+   "id": "EN02-N05",
+   "u": "N02",
+   "v": "N05",
+   "road": "光谷大道",
+   "express": false,
+   "length_km": 2.052,
+   "free_speed": 43
+  },
+  {
+   "id": "EN05-N02",
+   "u": "N05",
+   "v": "N02",
+   "road": "光谷大道",
+   "express": false,
+   "length_km": 2.052,
+   "free_speed": 43
+  },
+  {
+   "id": "EN03-N04",
+   "u": "N03",
+   "v": "N04",
+   "road": "喻家山路",
+   "express": false,
+   "length_km": 0.694,
+   "free_speed": 48
+  },
+  {
+   "id": "EN04-N03",
+   "u": "N04",
+   "v": "N03",
+   "road": "喻家山路",
+   "express": false,
+   "length_km": 0.694,
+   "free_speed": 48
+  },
+  {
+   "id": "EN05-N07",
+   "u": "N05",
+   "v": "N07",
+   "road": "高新大道",
+   "express": false,
+   "length_km": 0.914,
+   "free_speed": 47
+  },
+  {
+   "id": "EN07-N05",
+   "u": "N07",
+   "v": "N05",
+   "road": "高新大道",
+   "express": false,
+   "length_km": 0.914,
+   "free_speed": 47
+  },
+  {
+   "id": "EN07-N06",
+   "u": "N07",
+   "v": "N06",
+   "road": "高新大道",
+   "express": false,
+   "length_km": 1.674,
+   "free_speed": 56
+  },
+  {
+   "id": "EN06-N07",
+   "u": "N06",
+   "v": "N07",
+   "road": "高新大道",
+   "express": false,
+   "length_km": 1.674,
+   "free_speed": 56
+  },
+  {
+   "id": "EN00-N01",
+   "u": "N00",
+   "v": "N01",
+   "road": "光谷路",
+   "express": false,
+   "length_km": 0.222,
+   "free_speed": 46
+  },
+  {
+   "id": "EN01-N00",
+   "u": "N01",
+   "v": "N00",
+   "road": "光谷路",
+   "express": false,
+   "length_km": 0.222,
+   "free_speed": 46
+  },
+  {
+   "id": "EN22-N12",
+   "u": "N22",
+   "v": "N12",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 1.059,
+   "free_speed": 54
+  },
+  {
+   "id": "EN12-N22",
+   "u": "N12",
+   "v": "N22",
+   "road": "珞狮路",
+   "express": false,
+   "length_km": 1.059,
+   "free_speed": 54
+  },
+  {
+   "id": "XN23-N01",
+   "u": "N23",
+   "v": "N01",
+   "road": "东湖隧道",
+   "express": true,
+   "length_km": 6.87,
+   "free_speed": 85
+  },
+  {
+   "id": "XN01-N23",
+   "u": "N01",
+   "v": "N23",
+   "road": "东湖隧道",
+   "express": true,
+   "length_km": 6.87,
+   "free_speed": 85
+  },
+  {
+   "id": "XN21-N06",
+   "u": "N21",
+   "v": "N06",
+   "road": "三环线",
+   "express": true,
+   "length_km": 8.15,
+   "free_speed": 85
+  },
+  {
+   "id": "XN06-N21",
+   "u": "N06",
+   "v": "N21",
+   "road": "三环线",
+   "express": true,
+   "length_km": 8.15,
+   "free_speed": 85
+  },
+  {
+   "id": "EN04-N24",
+   "u": "N04",
+   "v": "N24",
+   "road": "喻家湖路",
+   "express": false,
+   "length_km": 1.014,
+   "free_speed": 48
+  },
+  {
+   "id": "EN24-N04",
+   "u": "N24",
+   "v": "N04",
+   "road": "喻家湖路",
+   "express": false,
+   "length_km": 1.014,
+   "free_speed": 48
+  }
+ ],
+ "city": "武汉市洪山区"
+}
